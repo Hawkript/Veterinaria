@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Clínica Veterinaria Fisac Ferrández - Burgos | Cuidado profesional para tu mascota</title>
+    <meta name="description" content="Clínica veterinaria en Burgos con servicios de traumatología, cirugía, diagnóstico por imagen y medicina interna. Equipo profesional y tecnología avanzada para el cuidado de tu mascota.">
+    <meta name="keywords" content="clínica veterinaria, Burgos, cirugía animal, diagnóstico por imagen, traumatología, medicina interna, cuidados mascota">
+    <link rel="stylesheet" href="style.css">
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "VeterinaryCare",
+        "name": "Clínica Veterinaria Fisac Ferrández",
+        "address": {
+            "@type": "PostalAddress",
+            "streetAddress": "C/ Las Calzadas, 4",
+            "addressLocality": "Burgos",
+            "postalCode": "09004",
+            "addressCountry": "ES"
+        },
+        "telephone": "947200735",
+        "openingHours": ["Mo-Fr 10:00-14:00", "Mo-Fr 17:00-20:00", "Sa 10:00-14:00"]
+    }
+    </script>
+</head>
+<body>
+    <!-- Accessibility Button -->
+    <button id="accessibility-btn" class="accessibility-btn" aria-label="Opciones de accesibilidad">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path d="M12 2C13.1 2 14 2.9 14 4C14 5.1 13.1 6 12 6C10.9 6 10 5.1 10 4C10 2.9 10.9 2 12 2ZM21 9V7L15 5.5C14.8 4.1 13.6 3 12.1 3C10.6 3 9.4 4.1 9.2 5.5L3 7V9L9 7.5V16H7V22H17V16H15V7.5L21 9Z" fill="currentColor"/>
+        </svg>
+    </button>
+
+    <!-- Accessibility Panel -->
+    <div id="accessibility-panel" class="accessibility-panel hidden">
+        <div class="accessibility-content">
+            <h3>Opciones de Accesibilidad</h3>
+            <div class="accessibility-controls">
+                <button id="font-increase" class="accessibility-control">Aumentar texto</button>
+                <button id="font-decrease" class="accessibility-control">Disminuir texto</button>
+                <button id="high-contrast" class="accessibility-control">Alto contraste</button>
+                <button id="reset-accessibility" class="accessibility-control">Restablecer</button>
+            </div>
+            <button id="close-accessibility" class="close-btn">×</button>
+        </div>
+    </div>
+
+    <!-- GDPR Banner -->
+    <div id="gdpr-banner" class="gdpr-banner">
+        <div class="gdpr-content">
+            <p>Utilizamos cookies para mejorar su experiencia en nuestro sitio web. Al continuar navegando, acepta nuestro uso de cookies conforme al RGPD.</p>
+            <div class="gdpr-buttons">
+                <button id="accept-all" class="btn btn--primary">Aceptar todas</button>
+                <button id="reject-all" class="btn btn--secondary">Rechazar</button>
+                <button id="configure-cookies" class="btn btn--outline">Configurar</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Header -->
+    <header class="header" id="header">
+        <div class="container">
+            <div class="header-content">
+                <div class="logo">
+                     <a href="index.html">
+                        <img src="img/logo.png" alt="Logo de la Clínica Veterinaria Fisac Ferrández" /></a>
+                </div>
+                <nav class="nav" id="nav">
+                    <ul class="nav-list">
+                        <li><a href="index.html" class="nav-link">Inicio</a></li>
+                        <li><a href="quienes-somos.html" class="nav-link">Quienes somos</a></li>
+                        <li><a href="instalaciones.html" class="nav-link">Instalaciones</a></li>
+                        <li><a href="servicios.html" class="nav-link">Servicios</a></li>
+                        <li><a href="blog.html" class="nav-link">Blog</a></li>
+                        <li><a href="mi-mascota-online.html" class="nav-link">Mi mascota online</a></li>
+                        <li><a href="contacto.html" class="nav-link">Contacto</a></li>
+                    </ul>
+                </nav>
+                <button class="mobile-menu-btn" id="mobile-menu-btn">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+        </div>
+
+    </header>
+    <main>
+         <!-- Contact Section -->
+        <section id="contacto" class="contact">
+            <div class="container">
+                <div class="section-header">
+                    <h2>Contacto</h2>
+                    <p>Estamos aquí para ayudarte.</p>
+                    <p>A traves de este formulario nos puedes solicitar acceso a</p>
+                    <p>Mi Mascota Online</p>
+                </div>
+                <div class="contact-content">
+                    <div class="contact-form-container">
+                        <form class="contact-form" id="contact-form">
+                            <div class="form-group">
+                                <label for="name" class="form-label">Nombre completo</label>
+                                <input type="text" id="name" name="name" class="form-control" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="email" class="form-label">Email</label>
+                                <input type="email" id="email" name="email" class="form-control" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="phone" class="form-label">Teléfono</label>
+                                <input type="tel" id="phone" name="phone" class="form-control">
+                            </div>
+                            <div class="form-group">
+                                <label for="subject" class="form-label">Asunto</label>
+                                <select id="subject" name="subject" class="form-control" required>
+                                    <option value="">Selecciona un asunto</option>
+                                    <option value="cita">Solicitar cita</option>
+                                    <option value="urgencia">Urgencia</option>
+                                    <option value="consulta">Consulta general</option>
+                                    <option value="app">Mi mascota online</option>
+                                </select>
+                            </div>
+                            <div class="form-group">
+                                <label for="message" class="form-label">Mensaje</label>
+                                <textarea id="message" name="message" class="form-control" rows="5" required></textarea>
+                            </div>
+                            <button type="submit" class="btn btn--primary btn--full-width">Enviar mensaje</button>
+                        </form>
+                    </div>
+                    <div class="contact-info-detailed">
+                        <div class="contact-detail">
+                            <h4>📍 Dirección</h4>
+                            <p>C/ Las Calzadas, 4<br>09004 Burgos, España</p>
+                        </div>
+                        <div class="contact-detail">
+                            <h4>📞 Teléfonos</h4>
+                            <p>Citas: <a href="tel:947200735">947 20 07 35</a><br>
+                            Urgencias: <a href="tel:689569171">689 56 91 71</a></p>
+                        </div>
+                        <div class="contact-detail">
+                            <h4>🕒 Horarios</h4>
+                            <p><strong>Lunes - Viernes:</strong><br>10:00 - 14:00h | 17:00 - 20:00h</p>
+                            <p><strong>Sábados:</strong> 10:00 - 14:00h</p>
+                            <p><strong>Domingos:</strong> Cerrado</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+<!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h4>Clínica Veterinaria Fisac Ferrández</h4>
+                    <p>Cuidado profesional y especializado para tu mascota desde 2003.</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Contacto</h4>
+                    <p>📍 C/ Las Calzadas, 4 - 09004 Burgos</p>
+                    <p>📞 947 20 07 35 / 689 56 91 71</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Horarios</h4>
+                    <p>Lunes - Viernes: 10:00 - 14:00 | 17:00 - 20:00</p>
+                    <p>Sábados: 10:00 - 14:00</p>
+                    <p>Domingos: Cerrado</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 Clínica Veterinaria Fisac Ferrández. Todos los derechos reservados.</p>
+                <p><a href="proteccion-datos.html" target="_blank">Política de Privacidad</a> | <a href="proteccion-datos.html" target="_blank">Política de Cookies</a></p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="app.js"></script>
+</body>
+</html>

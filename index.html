@@ -1,0 +1,373 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Clínica Veterinaria Fisac Ferrández - Burgos | Cuidado profesional para tu mascota</title>
+    <meta name="description" content="Clínica veterinaria en Burgos con servicios de traumatología, cirugía, diagnóstico por imagen y medicina interna. Equipo profesional y tecnología avanzada para el cuidado de tu mascota.">
+    <meta name="keywords" content="clínica veterinaria, Burgos, cirugía animal, diagnóstico por imagen, traumatología, medicina interna, cuidados mascota">
+    <link rel="stylesheet" href="style.css">
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "VeterinaryCare",
+        "name": "Clínica Veterinaria Fisac Ferrández",
+        "address": {
+            "@type": "PostalAddress",
+            "streetAddress": "C/ Las Calzadas, 4",
+            "addressLocality": "Burgos",
+            "postalCode": "09004",
+            "addressCountry": "ES"
+        },
+        "telephone": "947200735",
+        "openingHours": ["Mo-Fr 10:00-14:00", "Mo-Fr 17:00-20:00", "Sa 10:00-14:00"]
+    }
+    </script>
+</head>
+<body>
+    <!-- Accessibility Button -->
+    <button id="accessibility-btn" class="accessibility-btn" aria-label="Opciones de accesibilidad">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path d="M12 2C13.1 2 14 2.9 14 4C14 5.1 13.1 6 12 6C10.9 6 10 5.1 10 4C10 2.9 10.9 2 12 2ZM21 9V7L15 5.5C14.8 4.1 13.6 3 12.1 3C10.6 3 9.4 4.1 9.2 5.5L3 7V9L9 7.5V16H7V22H17V16H15V7.5L21 9Z" fill="currentColor"/>
+        </svg>
+    </button>
+
+    <!-- Accessibility Panel -->
+    <div id="accessibility-panel" class="accessibility-panel hidden">
+        <div class="accessibility-content">
+            <h3>Opciones de Accesibilidad</h3>
+            <div class="accessibility-controls">
+                <button id="font-increase" class="accessibility-control">Aumentar texto</button>
+                <button id="font-decrease" class="accessibility-control">Disminuir texto</button>
+                <button id="high-contrast" class="accessibility-control">Alto contraste</button>
+                <button id="reset-accessibility" class="accessibility-control">Restablecer</button>
+            </div>
+            <button id="close-accessibility" class="close-btn">×</button>
+        </div>
+    </div>
+
+    <!-- GDPR Banner -->
+    <div id="gdpr-banner" class="gdpr-banner">
+        <div class="gdpr-content">
+            <p>Utilizamos cookies para mejorar su experiencia en nuestro sitio web. Al continuar navegando, acepta nuestro uso de cookies conforme al RGPD.</p>
+            <div class="gdpr-buttons">
+                <button id="accept-all" class="btn btn--primary">Aceptar todas</button>
+                <button id="reject-all" class="btn btn--secondary">Rechazar</button>
+                <button id="configure-cookies" class="btn btn--outline">Configurar</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Header -->
+    <header class="header" id="header">
+        <div class="container">
+            <div class="header-content">
+                <div class="logo">
+                     <a href="index.html">
+                        <img src="img/logo.png" alt="Logo de la Clínica Veterinaria Fisac Ferrández" /></a>
+                </div>
+                <nav class="nav" id="nav">
+                    <ul class="nav-list">
+                        <li><a href="index.html" class="nav-link">Inicio</a></li>
+                        <li><a href="quienes-somos.html" class="nav-link">Quienes somos</a></li>
+                        <li><a href="instalaciones.html" class="nav-link">Instalaciones</a></li>
+                        <li><a href="servicios.html" class="nav-link">Servicios</a></li>
+                        <li><a href="blog.html" class="nav-link">Blog</a></li>
+                        <li><a href="mi-mascota-online.html" class="nav-link">Mi mascota online</a></li>
+                        <li><a href="contacto.html" class="nav-link">Contacto</a></li>
+                    </ul>
+                </nav>
+                <button class="mobile-menu-btn" id="mobile-menu-btn">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+        </div>
+
+    </header>
+
+    <!-- Main Content -->
+    <main>
+       <!-- <div class="video-bg-container">
+           <video class="video-bg" autoplay muted loop playsinline>
+              <source src="img/video.mp4" type="video/mp4">
+                    Tu navegador no soporta vídeo HTML5.
+           </video>
+        </div> -->
+         </div class="video-bg-container">
+            <video class="video-bg" autoplay muted loop playsinline width="100%">
+              <source src="img/video.mp4" type="video/mp4">
+                    Tu navegador no soporta vídeo HTML5.
+           </video>
+         </div>
+        <!-- Hero Section -->
+        <section id="inicio" class="hero">
+            <div class="container">
+                <div class="hero-content">
+                    <h2>Cuidado profesional y especializado para tu mascota</h2>
+                    <p>Más de 20 años de experiencia en medicina veterinaria con tecnología de vanguardia y un equipo altamente cualificado.</p>
+                    <div class="hero-buttons">
+                        <a href="contacto.html" class="btn btn--primary btn--lg">Pedir Cita</a>
+                        <a href="servicios.html" class="btn btn--outline btn--lg">Nuestros Servicios</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Info Section -->
+        <section class="contact-info">
+            <div class="container">
+                <div class="contact-grid">
+                    <div class="contact-item">
+                        <div class="contact-icon">
+                            <svg width="32" height="32" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                <path d="M20 16V20C20 20.5523 19.5523 21 19 21H5C4.44772 21 4 20.5523 4 20V16M20 16L15 11L13.5858 12.4142C12.8047 13.1953 11.5437 13.1953 10.7626 12.4142L9 10.6569M20 16L18 18M4 16L9 11M4 16L6 18" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                            </svg>
+                        </div>
+                        <div class="contact-details">
+                            <h3>Cita previa</h3>
+                            <p><a href="tel:947200735">947 20 07 35</a></p>
+                        </div>
+                    </div>
+
+                    <div class="contact-item">
+                        <div class="contact-icon emergency">
+                            <svg width="32" height="32" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                <path d="M12 6V12L16 14M22 12C22 17.5228 17.5228 22 12 22C6.47715 22 2 17.5228 2 12C2 6.47715 6.47715 2 12 2C17.5228 2 22 6.47715 22 12Z" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                            </svg>
+                        </div>
+                        <div class="contact-details">
+                            <h3>Urgencias 24h</h3>
+                            <p><a href="tel:689569171">689 56 91 71</a></p>
+                        </div>
+                    </div>
+
+                    <div class="contact-item">
+                        <div class="contact-icon">
+                            <svg width="32" height="32" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                <path d="M21 10C21 17 12 23 12 23S3 17 3 10C3 5.02944 7.02944 1 12 1C16.9706 1 21 5.02944 21 10Z" stroke="currentColor" stroke-width="2"/>
+                                <circle cx="12" cy="10" r="3" stroke="currentColor" stroke-width="2"/>
+                            </svg>
+                        </div>
+                        <div class="contact-details">
+                            <h3>Dónde estamos</h3>
+                            <p>C/ Las Calzadas, 4<br>09004 Burgos</p>
+                        </div>
+                    </div>
+
+                    <div class="contact-item">
+                        <div class="contact-icon">
+                            <svg width="32" height="32" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                <circle cx="12" cy="12" r="10" stroke="currentColor" stroke-width="2"/>
+                                <polyline points="12,6 12,12 16,14" stroke="currentColor" stroke-width="2"/>
+                            </svg>
+                        </div>
+                        <div class="contact-details">
+                            <h3>Horario</h3>
+                            <p><strong>Lunes - Viernes:</strong><br>10:00 - 14:00h<br>17:00 - 20:00h</p>
+                            <p><strong>Sábados:</strong><br>10:00 - 14:00h</p>
+                            <p><strong>Domingos:</strong> Cerrado</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Services Section -->
+        <section id="servicios" class="services">
+            <div class="container">
+                <div class="section-header">
+                    <h2>Nuestros Servicios</h2>
+                    <p>Un equipo muy formado y profesional a tu servicio</p>
+                </div>
+                <div class="services-grid">
+                    <div class="service-item">
+                        <div class="service-icon">
+                            <svg width="48" height="48" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                <path d="M20 12L16 8L12 12L8 8L4 12M20 12V20H4V12" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                            </svg>
+                        </div>
+                        <h3>Traumatología</h3>
+                        <p>Tratamiento especializado de fracturas y lesiones óseas con técnicas avanzadas.</p>
+                    </div>
+
+                    <div class="service-item">
+                        <div class="service-icon">
+                            <svg width="48" height="48" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                <rect x="3" y="3" width="18" height="18" rx="2" ry="2" stroke="currentColor" stroke-width="2"/>
+                                <circle cx="8.5" cy="8.5" r="1.5" fill="currentColor"/>
+                                <path d="M21 15L16 10L5 21" stroke="currentColor" stroke-width="2"/>
+                            </svg>
+                        </div>
+                        <h3>Diagnóstico por imagen</h3>
+                        <p>Radiografías y ecografías de última generación para diagnósticos precisos.</p>
+                    </div>
+
+                    <div class="service-item">
+                        <div class="service-icon">
+                            <svg width="48" height="48" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                <path d="M12 2L2 7V17C2 17.5523 2.44772 18 3 18H21C21.5523 18 22 17.5523 22 17V7L12 2Z" stroke="currentColor" stroke-width="2"/>
+                                <circle cx="12" cy="11" r="2" stroke="currentColor" stroke-width="2"/>
+                            </svg>
+                        </div>
+                        <h3>Laboratorio propio</h3>
+                        <p>Análisis clínicos rápidos y precisos con resultados en tiempo récord.</p>
+                    </div>
+
+                    <div class="service-item">
+                        <div class="service-icon">
+                            <svg width="48" height="48" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                <path d="M4 7L20 7M10 11V17M14 11V17M5 7L6 19C6 19.5523 6.44772 20 7 20H17C17.5523 20 18 19.5523 18 19L19 7M9 7V4C9 3.44772 9.44772 3 10 3H14C14.5523 3 15 3.44772 15 4V7" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                            </svg>
+                        </div>
+                        <h3>Cirugía</h3>
+                        <p>Intervenciones quirúrgicas con equipos modernos y técnicas mínimamente invasivas.</p>
+                    </div>
+
+                    <div class="service-item">
+                        <div class="service-icon">
+                            <svg width="48" height="48" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                <path d="M20.84 4.61A5.5 5.5 0 0 0 16.5 2.03A5.44 5.44 0 0 0 12 4.53A5.44 5.44 0 0 0 7.5 2.03A5.5 5.5 0 0 0 3.16 4.61C1.87 5.91 1.87 8.09 3.16 9.39L12 18.23L20.84 9.39C22.13 8.09 22.13 5.91 20.84 4.61Z" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                            </svg>
+                        </div>
+                        <h3>Medicina interna</h3>
+                        <p>Diagnóstico y tratamiento de enfermedades internas con enfoque integral.</p>
+                    </div>
+
+                    <div class="service-item">
+                        <div class="service-icon">
+                            <svg width="48" height="48" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                <path d="M8 21L12 17L16 21M8 3L12 7L16 3M3 8L7 12L3 16M21 8L17 12L21 16" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                            </svg>
+                        </div>
+                        <h3>Peluquería Canina</h3>
+                        <p>Servicios de estética y cuidado para mantener a tu mascota siempre perfecta.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Mi Mascota Online Section -->
+        <section id="mi-mascota-online" class="app-section">
+            <div class="container">
+                <div class="app-content">
+                    <div class="app-info">
+                        <h2>Mi mascota online</h2>
+                        <h3>¡DESCÁRGATELA YA!</h3>
+                        <p>Gestiona las citas de tu mascota, consulta su historial médico y mantente al día con sus tratamientos desde tu móvil.</p>
+                        <p><strong>Solicita usuario y contraseña a nuestro personal</strong></p>
+                        <div class="app-buttons">
+                            <a href="contacto.html">
+                            <button class="btn btn--primary">Solicitar acceso</button>
+                            </a>
+                            <a href="tel:947200735" class="btn btn--outline">Llamar ahora</a>
+                        </div>
+                    </div>
+                    <div class="app-mockup">
+                        <div class="phone-mockup">
+                            <div class="phone-screen">
+                                <div class="app-interface">
+                                    <h4>Mi Mascota</h4>
+                                    <p>📱 Citas online</p>
+                                    <p>📋 Historial médico</p>
+                                    <p>💊 Recordatorios</p>
+                                    <p>📊 Seguimiento</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- About Section -->
+        <section id="quienes-somos" class="about">
+            <div class="container">
+                <div class="section-header">
+                    <h2>Quiénes Somos</h2>
+                    <p>Experiencia y profesionalidad al servicio de tu mascota</p>
+                </div>
+                <div class="about-content">
+                    <div class="about-text">
+                        <p>La Clínica Veterinaria Fisac Ferrández lleva más de dos décadas dedicada al cuidado integral de mascotas en Burgos. Nuestro equipo multidisciplinar está formado por profesionales altamente cualificados que trabajan con pasión para ofrecer la mejor atención veterinaria.</p>
+                        <p>Contamos con las últimas tecnologías en diagnóstico y tratamiento, incluyendo aparatos de monitoreo y escáner de mascotas de última generación. Nuestro compromiso es brindar un servicio cercano, profesional y de calidad.</p>
+                    </div>
+                    <div class="team-stats">
+                        <div class="stat">
+                            <h3>20+</h3>
+                            <p>Años de experiencia</p>
+                        </div>
+                        <div class="stat">
+                            <h3>5000+</h3>
+                            <p>Mascotas atendidas</p>
+                        </div>
+                        <div class="stat">
+                            <h3>24/7</h3>
+                            <p>Urgencias disponibles</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Installations Section -->
+        <section id="instalaciones" class="installations">
+            <div class="container">
+                <div class="section-header">
+                    <h2>Nuestras Instalaciones</h2>
+                    <p>Espacios modernos diseñados para el bienestar de tu mascota</p>
+                </div>
+                <div class="installations-grid">
+                    <div class="installation-item">
+                        <h3>🏥 Consultas especializadas</h3>
+                        <p>Salas equipadas con tecnología avanzada para exámenes completos y consultas especializadas.</p>
+                    </div>
+                    <div class="installation-item">
+                        <h3>🔬 Laboratorio propio</h3>
+                        <p>Laboratorio completamente equipado para análisis inmediatos y diagnósticos precisos.</p>
+                    </div>
+                    <div class="installation-item">
+                        <h3>🏥 Quirófano moderno</h3>
+                        <p>Quirófano con equipos de última generación y sistemas de monitorización avanzados.</p>
+                    </div>
+                    <div class="installation-item">
+                        <h3>🏨 Hospitalización</h3>
+                        <p>Área de hospitalización cómoda y segura para la recuperación de tu mascota.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h4>Clínica Veterinaria Fisac Ferrández</h4>
+                    <p>Cuidado profesional y especializado para tu mascota desde 2003.</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Contacto</h4>
+                    <p>📍 C/ Las Calzadas, 4 - 09004 Burgos</p>
+                    <p>📞 947 20 07 35 / 689 56 91 71</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Horarios</h4>
+                    <p>Lunes - Viernes: 10:00 - 14:00 | 17:00 - 20:00</p>
+                    <p>Sábados: 10:00 - 14:00</p>
+                    <p>Domingos: Cerrado</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 Clínica Veterinaria Fisac Ferrández. Todos los derechos reservados.</p>
+                <p><a href="proteccion-datos.html" target="_blank">Política de Privacidad</a> | <a href="proteccion-datos.html" target="_blank">Política de Cookies</a></p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="app.js"></script>
+</body>
+</html>
